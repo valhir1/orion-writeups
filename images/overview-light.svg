@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312" role="img" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>ORION and the two servers</title>
+<rect width="820" height="312" fill="#ffffff"/>
+<rect x="184" y="16" width="208" height="280" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="200" y="42" font-size="14" font-weight="600" fill="#59636e">Workstation</text>
+<rect x="588" y="16" width="216" height="280" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<text x="604" y="42" font-size="14" font-weight="600" fill="#59636e">Storage server</text>
+<rect x="16" y="106" width="116" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="74.0" y="135" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Phone app</text>
+<rect x="16" y="174" width="116" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="74.0" y="203" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Terminal</text>
+<rect x="204" y="60" width="168" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="288.0" y="89" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Main model</text>
+<rect x="204" y="140" width="168" height="48" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+<text x="288.0" y="169" font-size="14" font-weight="600" text-anchor="middle" fill="#1f2328">ORION server</text>
+<rect x="204" y="220" width="168" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="288.0" y="249" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Scheduled tasks</text>
+<rect x="608" y="60" width="176" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="696.0" y="89" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Smaller model</text>
+<rect x="608" y="140" width="176" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="696.0" y="162" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Applications</text>
+<text x="696.0" y="179" font-size="12" text-anchor="middle" fill="#59636e">containers and VMs</text>
+<rect x="608" y="220" width="176" height="48" rx="6" fill="#ffffff" stroke="#59636e" stroke-width="1"/>
+<text x="696.0" y="242" font-size="14" font-weight="400" text-anchor="middle" fill="#1f2328">Backups</text>
+<text x="696.0" y="259" font-size="12" text-anchor="middle" fill="#59636e">two copies</text>
+<path d="M132 130 L160 130 L160 156 L194 156" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="203,156 194,151 194,161" fill="#59636e"/>
+<path d="M132 198 L160 198 L160 172 L194 172" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="203,172 194,167 194,177" fill="#59636e"/>
+<path d="M288 139 L288 117" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="288,109 283,118 293,118" fill="#59636e"/>
+<path d="M288 220 L288 198" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="288,190 283,199 293,199" fill="#59636e"/>
+<path d="M373 154 L414 154 L414 84 L598 84" fill="none" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polygon points="607,84 598,79 598,89" fill="#59636e"/>
+<text x="502" y="74" font-size="13" text-anchor="middle" fill="#59636e">if the main model stops</text>
+<path d="M373 168 L598 168" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="607,168 598,163 598,173" fill="#59636e"/>
+<text x="510" y="158" font-size="13" text-anchor="middle" fill="#59636e">administers</text>
+<path d="M372 244 L598 244" fill="none" stroke="#59636e" stroke-width="1.5"/>
+<polygon points="607,244 598,239 598,249" fill="#59636e"/>
+<text x="490" y="234" font-size="13" text-anchor="middle" fill="#59636e">nightly backup</text>
+</svg>
